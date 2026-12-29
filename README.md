@@ -113,6 +113,7 @@ This fork inherits the excellent model support from `mipidsi`. The following mod
 
 -   GC9107
 -   GC9A01
+-   GC9B72
 -   ILI9341
 -   ILI9342C
 -   ILI9486
